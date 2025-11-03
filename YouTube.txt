@@ -1,19 +1,19 @@
 TITLE
-🎧 | [MUSIC TITLE HERE]
+🎧 | Welcome to Wild West Sunshine
 
 
 
 
 DESCRIPTION
-[DESCRIPTION HERE THAT CAN BE POSTED ON SOCIAL MEDIA]
+Out of boredom, let us try the American country instrumental soundtrack just to see how far we get. Here is the first version of the wild west!
 
-#electronicmusic #soundtrack
+#country #soundtrack #violin #melodic #uplifting #lively
 
 
 § COLLECTIONS
 ━━━━━━━━━━━━
-Album Playlist: https://youtube.com/playlist?list=[ALBUM_LIST_HERE]
-Genre Playlist: https://youtube.com/playlist?list=[ALBUM_LIST_HERE]
+Album Playlist: https://youtube.com/playlist?list=PLRci7HJoTcAhqjFvS5M2_trqNGW1RoPVn
+Genre Playlist: https://youtube.com/playlist?list=PLRci7HJoTcAig_Qh_wN-57n5iFHHSxgYL
 
 
 § METADATA
@@ -21,7 +21,7 @@ Genre Playlist: https://youtube.com/playlist?list=[ALBUM_LIST_HERE]
 Music made in: https://www.udio.com/
 Project by: (Holloway) Chew, Kean Ho
 Music License: (Holloway) Chew, Kean Ho's Proprietary License (https://doi.org/10.5281/zenodo.13767361)
-Repository: [REPOSITORY_HERE]
+Repository: https://github.com/ChewKeanHo/soundtracks-welcome-to-wild-west-sunshine
 
 
 § FAQ
@@ -64,4 +64,4 @@ I just see A.I. is the next step forward and I want it to augment me; not resist
 
 
 TAGS
-electronicmusic, soundtrack
+country, soundtrack, violin solo, melodic, southern accent, country pop, pop, 1990s, uplifting, lively, energetic, fast, emotional

@@ -1,19 +1,25 @@
-# [MUSIC_TITLE_HERE] | (Holloway) Chew, Kean Ho's Soundtracks
+# Welcome to Wild West Sunshine | (Holloway) Chew, Kean Ho's Soundtracks
 
 [![chewkeanho-soundtracks](Thumbnails/video-thumbnail.jpg)](#)
 
-[MARKETING DESCRIPTION HERE]
+Out of boredom, let us try the American country instrumental soundtrack just
+to see how far we get. Here is the first version of the wild west!
 
 ```
-#electronicmusic #soundtrack
+#country #soundtrack #violin #melodic #uplifting #lively
 
-DO a $(stat TO/FILE) and then remove unnecessary filesystem info HERE
+  File: Audios/01_Welcome-to-Wild-West-Sunshine.mp3
+  Size: 11976704        Blocks: 23392      IO Block: 4096   regular file
+Access: 2025-11-04 06:40:38.662510710 +0800
+Modify: 2025-11-04 06:40:29.686476398 +0800
+Change: 2025-11-04 06:40:29.686476398 +0800
+ Birth: 2025-09-05 10:20:19.376075934 +0800
 
-On Published Date: YYYY-MM-DD
-On YouTube since : YYYY-MM-DD
+On Published Date: 2005-09-05
+On YouTube since : 2005-09-06
 ```
 
-[YouTube](#)
+[YouTube](https://www.youtube.com/watch?v=wQGU1qce6aw)
 
 * [Agreed GIMP License](.internals/terms-of-services/GimpORG_License.pdf)
 * [Agreed GIMP Privacy Policy](.internals/privacy-policy/GimpORG-Privacy-Policy.pdf)
@@ -46,9 +52,9 @@ follows:
 
 ```
 --------------------------------------------------------------------------------
-Title  : [MUSIC_TITLE_HERE]
+Title  : Welcome to Wild West Sunshine
 Artist : (Holloway) Chew, Kean Ho + UDIO
-SKU    : chewkeanho-soundtracks-[SKU_HERE]
+SKU    : chewkeanho-soundtracks-welcome-to-wild-west-sunshine
 License: (Holloway) Chew, Kean Ho's Proprietary License
 Procure: Coming Soon
 --------------------------------------------------------------------------------
